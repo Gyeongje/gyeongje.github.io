@@ -217,8 +217,15 @@ title: Gyeongje Oh
   <h2 class="cv-section__title"><i class="fa fa-bug"></i> <span data-en="Bug Bounty" data-ko="취약점 제보">취약점 제보</span></h2>
 
   <div class="cv-bounty">
+    <span class="cv-award__prize">$8,000</span>
+    <strong>VULN-XXXXX, etc. 15+ Cases</strong>
+    <p class="cv-timeline__sub">MSRC Bug Bounty: Windows Kernel</p>
+  </div>
+
+  <div class="cv-bounty">
+    <span class="cv-award__prize">$3,100</span>
     <strong>KVE-2023-0095, KVE-2023-5125</strong>
-    <p class="cv-timeline__sub" data-en="KISA Bug Bounty: 2 remote code execution vulnerabilities in an image viewer (bounty $3,100)" data-ko="KISA 취약점 신고포상제: 이미지 뷰어 원격 코드 실행 취약점 2건 (포상금 $3,100)">KISA 취약점 신고포상제: 이미지 뷰어 원격 코드 실행 취약점 2건 (포상금 $3,100)</p>
+    <p class="cv-timeline__sub" data-en="KISA Bug Bounty: 2 remote code execution vulnerabilities in an image viewer" data-ko="KISA 취약점 신고포상제: 이미지 뷰어 원격 코드 실행 취약점 2건">KISA 취약점 신고포상제: 이미지 뷰어 원격 코드 실행 취약점 2건</p>
   </div>
 </div>
 

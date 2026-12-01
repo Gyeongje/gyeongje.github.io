@@ -608,6 +608,10 @@ a.cv-award:hover {
   border-radius: 0 8px 8px 0;
 }
 
+.cv-bounty + .cv-bounty {
+  margin-top: 10px;
+}
+
 .cv-bounty strong {
   font-size: 100%;
   color: #1a1a2e;
