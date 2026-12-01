@@ -167,7 +167,7 @@ title: Gyeongje Oh
     </div>
 
     <div class="cv-awards-grid__cell cv-awards-grid__cell--dom">
-      <a class="cv-award" href="{{ '/assets/ict2026_vuln_contest.png' | prepend: site.baseurl }}">
+      <a class="cv-award" href="{{ '/assets/ict2026_vuln_contest.jpg' | prepend: site.baseurl }}">
         <span class="cv-award__place" data-en="Excellence" data-ko="우수상">Excellence</span>
         <span class="cv-award__name" data-en="ICT Security Vulnerability Discovery Contest (2026)" data-ko="ICT 보안 취약점 발굴 공모전 (2026)">ICT 보안 취약점 발굴 공모전 (2026)</span>
         <span class="cv-award__team" data-en="Gyeongje Oh" data-ko="오경제">오경제</span>
