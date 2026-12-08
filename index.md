@@ -218,7 +218,7 @@ title: Gyeongje Oh
 
   <div class="cv-bounty">
     <span class="cv-award__prize">$8,000</span>
-    <strong>VULN-XXXXX, etc. 15+ Cases</strong>
+    <strong>CVE-2026-12XXXX</strong>
     <p class="cv-timeline__sub">MSRC Bug Bounty: Windows Kernel</p>
   </div>
 
