@@ -137,9 +137,9 @@ permalink: /portfolio/
       <span class="pf-project__period">2025.03 ~ 2025.12</span>
     </div>
     <p class="pf-project__desc"
-       data-en="Research on commercial walkie-talkies, analyzing their firmware and RF voice encryption."
-       data-ko="상용 무전기를 대상으로, 펌웨어 및 RF 음성 암호화 분석 연구를 진행했습니다.">
-    상용 무전기를 대상으로, 펌웨어 및 RF 음성 암호화 분석 연구를 진행했습니다.
+       data-en="Research on commercial walkie-talkies, analyzing their firmware and RF voice encryption; discovered an encryption vulnerability and successfully eavesdropped on voice communications."
+       data-ko="상용 무전기를 대상으로, 펌웨어 및 RF 음성 암호화 분석 연구를 진행했고, 암호화 취약점을 발견하여 음성 도청까지 성공하였습니다.">
+    상용 무전기를 대상으로, 펌웨어 및 RF 음성 암호화 분석 연구를 진행했고, 암호화 취약점을 발견하여 음성 도청까지 성공하였습니다.
     </p>
     <div class="pf-project__tags">
       <span class="pf-tag">Radio</span><span class="pf-tag">RF</span><span class="pf-tag">SDR</span><span class="pf-tag">Firmware</span><span class="pf-tag">Voice Decryption</span>
@@ -153,9 +153,9 @@ permalink: /portfolio/
       <span class="pf-project__period">2024.03 ~ 2024.12</span>
     </div>
     <p class="pf-project__desc"
-       data-en="Research on TinyGS, an ESP32-based open-source satellite ground station with ~8,500 users, covering RF eavesdropping, forged-signal transmission, and over-the-air RF fuzzing; published at CISC."
-       data-ko="사용자 약 8,500명 규모의 ESP32 기반 오픈소스 위성 지상국 TinyGS를 대상으로, RF 도청·변조 신호 송신·Over-the-Air RF Fuzzing 보안 연구를 진행했고 정보보호학회(CISC)에 게재·발표했습니다.">
-    사용자 약 8,500명 규모의 ESP32 기반 오픈소스 위성 지상국 TinyGS를 대상으로, RF 도청·변조 신호 송신·Over-the-Air RF Fuzzing 보안 연구를 진행했고 정보보호학회(CISC)에 게재·발표했습니다.
+       data-en="Research on TinyGS, an open-source satellite ground station with ~8,500 users, covering RF eavesdropping, forged-signal transmission, and over-the-air RF fuzzing; published at CISC."
+       data-ko="사용자 약 8,500명 규모의 오픈소스 위성 지상국 TinyGS를 대상으로, RF 도청·변조 신호 송신·Over-the-Air RF Fuzzing 보안 연구를 진행했고 정보보호학회(CISC)에 게재·발표했습니다.">
+    사용자 약 8,500명 규모의 오픈소스 위성 지상국 TinyGS를 대상으로, RF 도청·변조 신호 송신·Over-the-Air RF Fuzzing 보안 연구를 진행했고 정보보호학회(CISC)에 게재·발표했습니다.
     </p>
     <div class="pf-project__tags">
       <span class="pf-tag">TinyGS</span><span class="pf-tag">ESP32</span><span class="pf-tag">LoRa</span><span class="pf-tag">SDR</span><span class="pf-tag">GNU Radio</span><span class="pf-tag">USRP</span><span class="pf-tag">OTA Fuzzing</span><span class="pf-tag">CISC</span>
@@ -165,7 +165,7 @@ permalink: /portfolio/
   <!-- ===== HAYYIM SECURITY ===== -->
   <div class="pf-project" id="hayyim">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🐛 HAYYIM SECURITY — Software Vulnerability Research" data-ko="🐛 HAYYIM SECURITY — 상용 소프트웨어 취약점 연구">🐛 HAYYIM SECURITY — 상용 소프트웨어 취약점 연구</h3>
+      <h3 class="pf-project__name" data-en="🐛 Commercial Software Vulnerability Research (HAYYIM SECURITY)" data-ko="🐛 상용 소프트웨어 취약점 연구 (하임시큐리티)">🐛 상용 소프트웨어 취약점 연구 (하임시큐리티)</h3>
       <span class="pf-project__period">2022.03 ~ 2023.12</span>
     </div>
     <span id="hayyim-office"></span><span id="hayyim-antivirus"></span><span id="hayyim-browser"></span><span id="hayyim-rdp"></span>
