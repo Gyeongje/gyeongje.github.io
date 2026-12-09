@@ -75,6 +75,10 @@ blockquote p {
 
 strong { color: #16a085; }
 
+/* Blog post body: medium weight so plain text reads as crisply as the bold accents */
+.post-content p,
+.post-content li { font-weight: 500; }
+
 .wrapper {
   max-width: 820px;
   margin: 40px auto;
