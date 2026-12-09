@@ -218,7 +218,7 @@ title: Gyeongje Oh
 
   <div class="cv-bounty">
     <span class="cv-award__prize">$8,000</span>
-    <strong>CVE-2026-12XXXX</strong>
+    <strong><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122704" target="_blank">CVE-2026-122704</a></strong>
     <p class="cv-timeline__sub">MSRC Bug Bounty: Windows Kernel</p>
   </div>
 
