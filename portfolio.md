@@ -20,7 +20,8 @@ permalink: /portfolio/
   <!-- ===== macOS BT ===== -->
   <div class="pf-project" id="macos-bt">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🍎 macOS Kernel Bluetooth Chipset Security Research (NSR)" data-ko="🍎 macOS 커널 블루투스 칩셋 보안 연구 (국가보안기술연구소)">🍎 macOS 커널 블루투스 칩셋 보안 연구 (국가보안기술연구소)</h3>
+      <span class="pf-project__org" data-en="NSR" data-ko="국가보안기술연구소">국가보안기술연구소</span>
+      <h3 class="pf-project__name" data-en="🍎 macOS Kernel Bluetooth Chipset Security Research" data-ko="🍎 macOS 커널 블루투스 칩셋 보안 연구">🍎 macOS 커널 블루투스 칩셋 보안 연구</h3>
       <span class="pf-project__period">2026.02 ~ 2026.11</span>
     </div>
     <p class="pf-project__desc"
@@ -36,7 +37,8 @@ permalink: /portfolio/
   <!-- ===== MS Exchange Server ===== -->
   <div class="pf-project" id="ms-exchange">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="📧 MS Exchange Server Vulnerability Research (Intelligence Agency)" data-ko="📧 MS Exchange Server 취약점 연구 (정보기관)">📧 MS Exchange Server 취약점 연구 (정보기관)</h3>
+      <span class="pf-project__org" data-en="Intelligence Agency" data-ko="정보기관">정보기관</span>
+      <h3 class="pf-project__name" data-en="📧 MS Exchange Server Vulnerability Research" data-ko="📧 MS Exchange Server 취약점 연구">📧 MS Exchange Server 취약점 연구</h3>
       <span class="pf-project__period">2026.02 ~ 2026.12</span>
     </div>
     <p class="pf-project__desc"
@@ -52,7 +54,8 @@ permalink: /portfolio/
   <!-- ===== Windows Kernel LPE + LLM/MCP ===== -->
   <div class="pf-project" id="windows-lpe">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🪟 Windows Kernel LPE & LLM/MCP Automation (Intelligence Agency)" data-ko="🪟 Windows Kernel LPE 및 LLM/MCP 자동화 연구 (정보기관)">🪟 Windows Kernel LPE 및 LLM/MCP 자동화 연구 (정보기관)</h3>
+      <span class="pf-project__org" data-en="Intelligence Agency" data-ko="정보기관">정보기관</span>
+      <h3 class="pf-project__name" data-en="🪟 Windows Kernel LPE & LLM/MCP Automation" data-ko="🪟 Windows Kernel LPE 및 LLM/MCP 자동화 연구">🪟 Windows Kernel LPE 및 LLM/MCP 자동화 연구</h3>
       <span class="pf-project__period">2025.04 ~ 2025.12</span>
     </div>
     <p class="pf-project__desc"
@@ -68,7 +71,8 @@ permalink: /portfolio/
   <!-- ===== Android Kernel MTE ===== -->
   <div class="pf-project" id="android-mte">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🤖 Android Kernel MTE Bypass Research (Samsung Electronics)" data-ko="🤖 Android Kernel MTE Bypass 연구 (삼성전자)">🤖 Android Kernel MTE Bypass 연구 (삼성전자)</h3>
+      <span class="pf-project__org" data-en="Samsung Electronics" data-ko="삼성전자">삼성전자</span>
+      <h3 class="pf-project__name" data-en="🤖 Android Kernel MTE Bypass Research" data-ko="🤖 Android Kernel MTE Bypass 연구">🤖 Android Kernel MTE Bypass 연구</h3>
       <span class="pf-project__period">2025.08 ~ 2026.03</span>
     </div>
     <p class="pf-project__desc"
@@ -85,7 +89,8 @@ permalink: /portfolio/
   <div class="pf-project" id="gmo-ccsds">
     <span id="gmo-paper"></span>
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🛰️ Satellite OBC Security Tooling (GMO IERAE)" data-ko="🛰️ 위성 OBC 보안 도구 개발 (GMO IERAE)">🛰️ 위성 OBC 보안 도구 개발 (GMO IERAE)</h3>
+      <span class="pf-project__org" data-en="GMO IERAE" data-ko="GMO IERAE">GMO IERAE</span>
+      <h3 class="pf-project__name" data-en="🛰️ Satellite OBC Security Tooling" data-ko="🛰️ 위성 OBC 보안 도구 개발">🛰️ 위성 OBC 보안 도구 개발</h3>
       <span class="pf-project__period">2025.07 ~ 2026.03</span>
     </div>
     <p class="pf-project__desc"
@@ -101,7 +106,8 @@ permalink: /portfolio/
   <!-- ===== Satellite Signal & Commercial GS ===== -->
   <div class="pf-project" id="satellite-rx">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="📡 Satellite Signal Reception & Commercial Ground Station Security (Intelligence Agency)" data-ko="📡 인공위성 신호 수신 및 상용 지상국 보안 연구 (정보기관)">📡 인공위성 신호 수신 및 상용 지상국 보안 연구 (정보기관)</h3>
+      <span class="pf-project__org" data-en="Intelligence Agency" data-ko="정보기관">정보기관</span>
+      <h3 class="pf-project__name" data-en="📡 Satellite Signal Reception & Commercial Ground Station Security" data-ko="📡 인공위성 신호 수신 및 상용 지상국 보안 연구">📡 인공위성 신호 수신 및 상용 지상국 보안 연구</h3>
       <span class="pf-project__period">2025.03 ~ 2025.12</span>
     </div>
     <p class="pf-project__desc"
@@ -117,7 +123,8 @@ permalink: /portfolio/
   <!-- ===== Drone (DJI/PX4) ===== -->
   <div class="pf-project" id="drone-security">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🛩️ DJI / PX4 Drone Vulnerability Analysis (DAPA)" data-ko="🛩️ DJI / PX4 상용 드론 보안 연구 (방위사업청)">🛩️ DJI / PX4 상용 드론 보안 연구 (방위사업청)</h3>
+      <span class="pf-project__org" data-en="DAPA" data-ko="방위사업청">방위사업청</span>
+      <h3 class="pf-project__name" data-en="🛩️ DJI / PX4 Drone Vulnerability Analysis" data-ko="🛩️ DJI / PX4 상용 드론 보안 연구">🛩️ DJI / PX4 상용 드론 보안 연구</h3>
       <span class="pf-project__period">2024.03 ~ 2024.12</span>
     </div>
     <p class="pf-project__desc"
@@ -133,7 +140,8 @@ permalink: /portfolio/
   <!-- ===== Commercial Radio RF ===== -->
   <div class="pf-project" id="radio-rf">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="📻 Commercial Radio RF Security Research (ETRI)" data-ko="📻 상용 무전기 RF 보안 연구 (ETRI)">📻 상용 무전기 RF 보안 연구 (ETRI)</h3>
+      <span class="pf-project__org" data-en="ETRI" data-ko="ETRI">ETRI</span>
+      <h3 class="pf-project__name" data-en="📻 Commercial Radio RF Security Research" data-ko="📻 상용 무전기 RF 보안 연구">📻 상용 무전기 RF 보안 연구</h3>
       <span class="pf-project__period">2025.03 ~ 2025.12</span>
     </div>
     <p class="pf-project__desc"
@@ -149,7 +157,8 @@ permalink: /portfolio/
   <!-- ===== Open-Source Ground Station (TinyGS) ===== -->
   <div class="pf-project" id="ground-station">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="📡 TinyGS Open-Source Ground Station Security Research (Intelligence Agency)" data-ko="📡 TinyGS 오픈소스 지상국 보안 연구 (정보기관)">📡 TinyGS 오픈소스 지상국 보안 연구 (정보기관)</h3>
+      <span class="pf-project__org" data-en="Intelligence Agency" data-ko="정보기관">정보기관</span>
+      <h3 class="pf-project__name" data-en="📡 TinyGS Open-Source Ground Station Security Research" data-ko="📡 TinyGS 오픈소스 지상국 보안 연구">📡 TinyGS 오픈소스 지상국 보안 연구</h3>
       <span class="pf-project__period">2024.03 ~ 2024.12</span>
     </div>
     <p class="pf-project__desc"
@@ -165,7 +174,8 @@ permalink: /portfolio/
   <!-- ===== HAYYIM SECURITY ===== -->
   <div class="pf-project" id="hayyim">
     <div class="pf-project__header">
-      <h3 class="pf-project__name" data-en="🐛 Commercial Software Vulnerability Research (HAYYIM SECURITY)" data-ko="🐛 상용 소프트웨어 취약점 연구 (하임시큐리티)">🐛 상용 소프트웨어 취약점 연구 (하임시큐리티)</h3>
+      <span class="pf-project__org" data-en="HAYYIM SECURITY" data-ko="하임시큐리티">하임시큐리티</span>
+      <h3 class="pf-project__name" data-en="🐛 Commercial Software Vulnerability Research" data-ko="🐛 상용 소프트웨어 취약점 연구">🐛 상용 소프트웨어 취약점 연구</h3>
       <span class="pf-project__period">2022.03 ~ 2023.12</span>
     </div>
     <span id="hayyim-office"></span><span id="hayyim-antivirus"></span><span id="hayyim-browser"></span><span id="hayyim-rdp"></span>
