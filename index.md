@@ -56,7 +56,10 @@ title: Gyeongje Oh
     <div class="cv-timeline__item">
       <div class="cv-timeline__date" data-en="2026.12 - Current" data-ko="2026.12 - 현재">2026.12 -&nbsp;Current</div>
       <div class="cv-timeline__content">
-        <strong data-en="Hyundai Mobis" data-ko="현대모비스">현대모비스</strong> <span class="cv-badge" data-en="Vehicle Cybersecurity" data-ko="차량 사이버보안">차량 사이버보안</span>
+        <strong data-en="Hyundai Mobis" data-ko="현대모비스">현대모비스</strong> <span class="cv-badge" data-en="Researcher" data-ko="연구원">연구원</span>
+        <ul class="cv-research-list">
+          <li><span class="cv-research-text" data-en="Vehicle Cybersecurity" data-ko="차량 사이버보안">차량 사이버보안</span></li>
+        </ul>
       </div>
     </div>
     <div class="cv-timeline__item">
@@ -64,12 +67,12 @@ title: Gyeongje Oh
       <div class="cv-timeline__content">
         <strong data-en="Kyung Hee University Hacking &amp; Security Lab (PWNLAB)" data-ko="경희대학교 해킹보안연구실(PWNLAB)">경희대학교 해킹보안연구실(PWNLAB)</strong> <span class="cv-badge" data-en="Lab Leader" data-ko="랩장">랩장</span>
         <ul class="cv-research-list">
-          <li><span class="cv-research-text" data-en="[NSR] Commissioned Research: macOS Bluetooth Firmware Research (2026.02 ~ 2026.11)" data-ko="[국가보안기술연구소] 위탁연구: macOS 블루투스 펌웨어 연구 (2026.02 ~ 2026.11)">[국가보안기술연구소] 위탁연구: macOS 블루투스 펌웨어 연구 (2026.02 ~ 2026.11)</span> <span class="cv-research-meta"><span class="cv-role cv-role--lead" data-en="Leading" data-ko="리더">리더</span> <a href="{{ '/portfolio/#macos-bt' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="[Intelligence Agency] Commissioned Research: Satellite Ground Station Security Research (2025.03 ~ 2025.12)" data-ko="[정보기관] 위탁연구: 인공위성 지상국 보안 연구 (2025.03 ~ 2025.12)">[정보기관] 위탁연구: 인공위성 지상국 보안 연구 (2025.03 ~ 2025.12)</span> <span class="cv-research-meta"><span class="cv-role cv-role--lead" data-en="Leading" data-ko="리더">리더</span> <a href="{{ '/portfolio/#satellite-rx' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="[Intelligence Agency] Commissioned Research: MS Exchange Server Vulnerability Research (2026.02 ~ 2026.12)" data-ko="[정보기관] 위탁연구: MS Exchange Server 취약점 연구 (2026.02 ~ 2026.12)">[정보기관] 위탁연구: MS Exchange Server 취약점 연구 (2026.02 ~ 2026.12)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span> <a href="{{ '/portfolio/#ms-exchange' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="[Intelligence Agency] Commissioned Research: Windows Kernel Vulnerability Research (2025.04 ~ 2025.12)" data-ko="[정보기관] 위탁연구: Windows 커널 취약점 연구 (2025.04 ~ 2025.12)">[정보기관] 위탁연구: Windows 커널 취약점 연구 (2025.04 ~ 2025.12)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span> <a href="{{ '/portfolio/#windows-lpe' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="[Samsung Electronics] Commissioned Research: Android MTE Bypass Research (2025.08 ~ 2026.03)" data-ko="[삼성전자] 위탁연구: Android MTE 우회 연구 (2025.08 ~ 2026.03)">[삼성전자] 위탁연구: Android MTE 우회 연구 (2025.08 ~ 2026.03)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span> <a href="{{ '/portfolio/#android-mte' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="[DAPA] Commissioned Research: Commercial Drone Neutralization Research (2024.03 ~ 2024.12)" data-ko="[방위사업청] 위탁연구: 상용 드론 무력화 연구 (2024.03 ~ 2024.12)">[방위사업청] 위탁연구: 상용 드론 무력화 연구 (2024.03 ~ 2024.12)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span> <a href="{{ '/portfolio/#drone-security' | prepend: site.baseurl }}">Details →</a></span></li>
+          <li><span class="cv-research-text" data-en="[NSR] Commissioned Research: macOS Bluetooth Firmware Research (2026.02 ~ 2026.11)" data-ko="[국가보안기술연구소] 위탁연구: macOS 블루투스 펌웨어 연구 (2026.02 ~ 2026.11)">[국가보안기술연구소] 위탁연구: macOS 블루투스 펌웨어 연구 (2026.02 ~ 2026.11)</span> <span class="cv-research-meta"><span class="cv-role cv-role--lead" data-en="Leading" data-ko="리더">리더</span></span></li>
+          <li><span class="cv-research-text" data-en="[Intelligence Agency] Commissioned Research: Satellite Ground Station Security Research (2025.03 ~ 2025.12)" data-ko="[정보기관] 위탁연구: 인공위성 지상국 보안 연구 (2025.03 ~ 2025.12)">[정보기관] 위탁연구: 인공위성 지상국 보안 연구 (2025.03 ~ 2025.12)</span> <span class="cv-research-meta"><span class="cv-role cv-role--lead" data-en="Leading" data-ko="리더">리더</span></span></li>
+          <li><span class="cv-research-text" data-en="[Intelligence Agency] Commissioned Research: MS Exchange Server Vulnerability Research (2026.02 ~ 2026.12)" data-ko="[정보기관] 위탁연구: MS Exchange Server 취약점 연구 (2026.02 ~ 2026.12)">[정보기관] 위탁연구: MS Exchange Server 취약점 연구 (2026.02 ~ 2026.12)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span></span></li>
+          <li><span class="cv-research-text" data-en="[Intelligence Agency] Commissioned Research: Windows Kernel Vulnerability Research (2025.04 ~ 2025.12)" data-ko="[정보기관] 위탁연구: Windows 커널 취약점 연구 (2025.04 ~ 2025.12)">[정보기관] 위탁연구: Windows 커널 취약점 연구 (2025.04 ~ 2025.12)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span></span></li>
+          <li><span class="cv-research-text" data-en="[Samsung Electronics] Commissioned Research: Android MTE Bypass Research (2025.08 ~ 2026.03)" data-ko="[삼성전자] 위탁연구: Android MTE 우회 연구 (2025.08 ~ 2026.03)">[삼성전자] 위탁연구: Android MTE 우회 연구 (2025.08 ~ 2026.03)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span></span></li>
+          <li><span class="cv-research-text" data-en="[DAPA] Commissioned Research: Commercial Drone Neutralization Research (2024.03 ~ 2024.12)" data-ko="[방위사업청] 위탁연구: 상용 드론 무력화 연구 (2024.03 ~ 2024.12)">[방위사업청] 위탁연구: 상용 드론 무력화 연구 (2024.03 ~ 2024.12)</span> <span class="cv-research-meta"><span class="cv-role" data-en="Member" data-ko="팀원">팀원</span></span></li>
         </ul>
       </div>
     </div>
@@ -78,7 +81,7 @@ title: Gyeongje Oh
       <div class="cv-timeline__content">
         <strong>GMO CyberSecurity by Ierae</strong> <span class="cv-badge">Internship</span>
         <ul class="cv-research-list">
-          <li><span class="cv-research-text" data-en="International Joint Research (MOU): Satellite Ground Station Security Research" data-ko="국제 공동연구(MOU): 인공위성 지상국 보안성 연구">국제 공동연구(MOU): 인공위성 지상국 보안성 연구</span> <span class="cv-research-meta"><a href="{{ '/portfolio/#gmo-ccsds' | prepend: site.baseurl }}">Details →</a></span></li>
+          <li><span class="cv-research-text" data-en="International Joint Research (MOU): Satellite Ground Station Security Research" data-ko="국제 공동연구(MOU): 인공위성 지상국 보안성 연구">국제 공동연구(MOU): 인공위성 지상국 보안성 연구</span></li>
         </ul>
       </div>
     </div>
@@ -87,10 +90,10 @@ title: Gyeongje Oh
       <div class="cv-timeline__content">
         <strong data-en="HAYYIM SECURITY" data-ko="하임시큐리티">HAYYIM SECURITY</strong> <span class="cv-badge">Security Researcher</span>
         <ul class="cv-research-list">
-          <li><span class="cv-research-text" data-en="Built automated vulnerability-discovery (fuzzing) tools for office document software" data-ko="오피스 문서 프로그램 대상 취약점 자동 탐지(퍼징) 도구 개발">오피스 문서 프로그램 대상 취약점 자동 탐지(퍼징) 도구 개발</span> <span class="cv-research-meta"><a href="{{ '/portfolio/#hayyim-office' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="Web browser security vulnerability research" data-ko="웹 브라우저 보안 취약점 연구">웹 브라우저 보안 취약점 연구</span> <span class="cv-research-meta"><a href="{{ '/portfolio/#hayyim-browser' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="Antivirus product security vulnerability research" data-ko="백신(안티바이러스) 제품 보안 취약점 연구">백신(안티바이러스) 제품 보안 취약점 연구</span> <span class="cv-research-meta"><a href="{{ '/portfolio/#hayyim-antivirus' | prepend: site.baseurl }}">Details →</a></span></li>
-          <li><span class="cv-research-text" data-en="Remote Desktop (RDP) security vulnerability research" data-ko="원격 데스크톱(RDP) 보안 취약점 연구">원격 데스크톱(RDP) 보안 취약점 연구</span> <span class="cv-research-meta"><a href="{{ '/portfolio/#hayyim-rdp' | prepend: site.baseurl }}">Details →</a></span></li>
+          <li><span class="cv-research-text" data-en="Built automated vulnerability-discovery (fuzzing) tools for office document software" data-ko="오피스 문서 프로그램 대상 취약점 자동 탐지(퍼징) 도구 개발">오피스 문서 프로그램 대상 취약점 자동 탐지(퍼징) 도구 개발</span></li>
+          <li><span class="cv-research-text" data-en="Web browser security vulnerability research" data-ko="웹 브라우저 보안 취약점 연구">웹 브라우저 보안 취약점 연구</span></li>
+          <li><span class="cv-research-text" data-en="Antivirus product security vulnerability research" data-ko="백신(안티바이러스) 제품 보안 취약점 연구">백신(안티바이러스) 제품 보안 취약점 연구</span></li>
+          <li><span class="cv-research-text" data-en="Remote Desktop (RDP) security vulnerability research" data-ko="원격 데스크톱(RDP) 보안 취약점 연구">원격 데스크톱(RDP) 보안 취약점 연구</span></li>
         </ul>
       </div>
     </div>
