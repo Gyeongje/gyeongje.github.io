@@ -63,7 +63,7 @@ title: Gyeongje Oh
       </div>
     </div>
     <div class="cv-timeline__item">
-      <div class="cv-timeline__date" data-en="2024.01 - Current" data-ko="2024.01 - 현재">2024.01 -&nbsp;Current</div>
+      <div class="cv-timeline__date">2024.01 -&nbsp;2026.12</div>
       <div class="cv-timeline__content">
         <strong data-en="Kyung Hee University Hacking &amp; Security Lab (PWNLAB)" data-ko="경희대학교 해킹보안연구실(PWNLAB)">경희대학교 해킹보안연구실(PWNLAB)</strong> <span class="cv-badge" data-en="Lab Leader" data-ko="랩장">랩장</span>
         <ul class="cv-research-list">
