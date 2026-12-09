@@ -31,10 +31,10 @@ title: Gyeongje Oh
 
   <div class="cv-timeline">
     <div class="cv-timeline__item">
-      <div class="cv-timeline__date" data-en="2025.03 - Current" data-ko="2025.03 - 현재">2025.03 -&nbsp;Current</div>
+      <div class="cv-timeline__date">2025.03 -&nbsp;2027.02</div>
       <div class="cv-timeline__content">
         <strong data-en="KYUNGHEE UNIVERSITY" data-ko="경희대학교">KYUNGHEE UNIVERSITY</strong>
-        <p data-en="M.S. in Department of Computer Engineering" data-ko="컴퓨터공학과 석사과정">M.S. in Department of Computer Engineering</p>
+        <p data-en="M.S. in Department of Computer Engineering" data-ko="컴퓨터공학과 석사">M.S. in Department of Computer Engineering</p>
         <p class="cv-timeline__sub"><a href="https://pwnlab.kr" target="_blank" data-en="Kyung Hee University Hacking &amp; Security Lab (PWNLAB)" data-ko="경희대학교 해킹보안연구실(PWNLAB)">경희대학교 해킹보안연구실(PWNLAB)</a> <span class="cv-badge"><span data-en="Lab Leader" data-ko="랩장">Lab Leader</span></span> · <span data-en="Advisor:" data-ko="지도교수:">Advisor:</span> <a href="https://pwnlab.kr/downloads/cv.pdf" target="_blank" data-en="Prof. Daehee Jang" data-ko="장대희 교수">Prof. Daehee Jang</a></p>
       </div>
     </div>
