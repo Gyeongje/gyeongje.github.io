@@ -51,20 +51,37 @@ permalink: /portfolio/
     </div>
   </div>
 
-  <!-- ===== Windows Kernel LPE + LLM/MCP ===== -->
+  <!-- ===== Windows Kernel LLM/MCP Pipeline (personal) ===== -->
+  <div class="pf-project" id="windows-pipeline">
+    <div class="pf-project__header">
+      <span class="pf-project__org" data-en="Personal Research" data-ko="개인연구">개인연구</span>
+      <h3 class="pf-project__name" data-en="LLM/MCP-Based Windows Kernel Vulnerability Analysis" data-ko="LLM/MCP 기반 Windows 커널 취약점 자동 분석">LLM/MCP 기반 Windows 커널 취약점 자동 분석</h3>
+      <span class="pf-project__period" data-en="2026.01 ~ Current" data-ko="2026.01 ~ 현재">2026.01 ~ 현재</span>
+    </div>
+    <p class="pf-project__desc"
+       data-en="Developed an LLM agent (MCP) pipeline on Hyper-V that automates Windows kernel vulnerability analysis. It uncovered a race-condition use-after-free (UAF) privilege escalation (LPE) vulnerability, reported to MSRC as CVE-2026-122704 and awarded an $8,000 bounty; 20+ further reports are under review."
+       data-ko="Hyper-V 환경과 LLM 에이전트(MCP)를 연결한 Windows 커널 취약점 분석 자동화 파이프라인을 개발했습니다. 이를 통해 Race Condition 기반 UAF 권한 상승(LPE) 취약점을 발견해 MSRC에 제보했고(CVE-2026-122704), 포상금 $8,000를 받았습니다. 이 외에도 20건 이상의 취약점 제보가 검토 중입니다.">
+    Hyper-V 환경과 LLM 에이전트(MCP)를 연결한 Windows 커널 취약점 분석 자동화 파이프라인을 개발했습니다. 이를 통해 Race Condition 기반 UAF 권한 상승(LPE) 취약점을 발견해 MSRC에 제보했고(CVE-2026-122704), 포상금 $8,000를 받았습니다. 이 외에도 20건 이상의 취약점 제보가 검토 중입니다.
+    </p>
+    <div class="pf-project__tags">
+      <span class="pf-tag">Windows Kernel</span><span class="pf-tag">LLM Agent</span><span class="pf-tag">MCP</span><span class="pf-tag">Hyper-V</span><span class="pf-tag">LPE</span><span class="pf-tag">MSRC</span><span class="pf-tag">CVE-2026-122704</span>
+    </div>
+  </div>
+
+  <!-- ===== Windows Kernel LPE (commissioned) ===== -->
   <div class="pf-project" id="windows-lpe">
     <div class="pf-project__header">
       <span class="pf-project__org" data-en="Intelligence Agency" data-ko="정보기관">정보기관</span>
-      <h3 class="pf-project__name" data-en="Windows Kernel LPE & LLM/MCP Automation" data-ko="Windows Kernel LPE 및 LLM/MCP 자동화 연구">Windows Kernel LPE 및 LLM/MCP 자동화 연구</h3>
+      <h3 class="pf-project__name" data-en="Windows Kernel LPE Research" data-ko="Windows Kernel LPE 연구">Windows Kernel LPE 연구</h3>
       <span class="pf-project__period">2025.04 ~ 2025.12</span>
     </div>
     <p class="pf-project__desc"
-       data-en="Research on the Windows kernel covering 1-day analysis and local privilege escalation (LPE) exploits, plus an LLM agent (MCP) pipeline on Hyper-V that automates vulnerability analysis. A new vulnerability found along the way was reported to MSRC (CVE-2026-122704)."
-       data-ko="Windows 커널을 대상으로 1-day 취약점 분석 및 권한 상승(LPE) 익스플로잇 연구를 진행했고, Hyper-V 환경과 LLM 에이전트(MCP)를 연결한 취약점 분석 자동화 파이프라인을 개발했습니다. 연구 과정에서 신규 취약점을 발견해 MSRC에 제보했습니다(CVE-2026-122704).">
-    Windows 커널을 대상으로 1-day 취약점 분석 및 권한 상승(LPE) 익스플로잇 연구를 진행했고, Hyper-V 환경과 LLM 에이전트(MCP)를 연결한 취약점 분석 자동화 파이프라인을 개발했습니다. 연구 과정에서 신규 취약점을 발견해 MSRC에 제보했습니다(CVE-2026-122704).
+       data-en="Research on the Windows kernel covering 1-day / 0-day vulnerability analysis and local privilege escalation (LPE) exploits."
+       data-ko="Windows 커널을 대상으로 1-day/0-day 취약점 분석 및 권한 상승(LPE) 익스플로잇 연구를 진행했습니다.">
+    Windows 커널을 대상으로 1-day/0-day 취약점 분석 및 권한 상승(LPE) 익스플로잇 연구를 진행했습니다.
     </p>
     <div class="pf-project__tags">
-      <span class="pf-tag">Windows Kernel</span><span class="pf-tag">LPE</span><span class="pf-tag">LLM Agent</span><span class="pf-tag">MCP</span><span class="pf-tag">Hyper-V</span><span class="pf-tag">MSRC</span><span class="pf-tag">CVE-2026-122704</span>
+      <span class="pf-tag">Windows Kernel</span><span class="pf-tag">LPE</span><span class="pf-tag">1-day</span><span class="pf-tag">0-day</span><span class="pf-tag">Exploit</span>
     </div>
   </div>
 
