@@ -110,7 +110,7 @@ title: Gyeongje Oh
       <div class="cv-timeline__content">
         <strong>"A Prompt-Engineered Language-Model Pipeline for Windows Kernel Vulnerability Research"</strong>
         <p><span data-en="Master's Thesis, Kyung Hee University" data-ko="경희대학교 석사 학위청구논문">경희대학교 석사 학위청구논문</span> <span class="cv-badge">Defended</span></p>
-        <p class="cv-timeline__sub">Gyeongje Oh · <span data-en="Advisor: Daehee Jang" data-ko="지도교수: 장대희">Advisor: Daehee Jang</span></p>
+        <p class="cv-timeline__sub">Gyeongje Oh, Daehee Jang</p>
       </div>
     </div>
     <div class="cv-timeline__item">
