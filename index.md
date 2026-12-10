@@ -108,7 +108,7 @@ title: Gyeongje Oh
     <div class="cv-timeline__item">
       <div class="cv-timeline__date">2026.12</div>
       <div class="cv-timeline__content">
-        <strong>"A Prompt-Engineered Language-Model Pipeline for Windows Kernel Vulnerability Research"</strong>
+        <strong>A Prompt-Engineered Language-Model Pipeline for Windows Kernel Vulnerability Research</strong>
         <p><span data-en="Master's Thesis, Kyung Hee University" data-ko="경희대학교 석사 학위청구논문">경희대학교 석사 학위청구논문</span> <span class="cv-badge">Defended</span></p>
         <p class="cv-timeline__sub">Gyeongje Oh, Daehee Jang</p>
       </div>
@@ -116,7 +116,7 @@ title: Gyeongje Oh
     <div class="cv-timeline__item">
       <div class="cv-timeline__date">2026.08</div>
       <div class="cv-timeline__content">
-        <strong>"CCSDS based Firewall for Modern Satellite System"</strong>
+        <strong>CCSDS based Firewall for Modern Satellite System</strong>
         <p>Computers & Security (SCI) <span class="cv-badge">Accepted</span></p>
         <p class="cv-timeline__sub">Woohyeop Im, Gyeongje Oh, Shinichi Kan, Kosuke Ito, Hikohiro Lin, Sayeon Kim, Jinwoo Jeong, Sangbom Yun, Daehee Jang</p>
       </div>
@@ -124,7 +124,7 @@ title: Gyeongje Oh
     <div class="cv-timeline__item">
       <div class="cv-timeline__date">2026.05</div>
       <div class="cv-timeline__content">
-        <strong data-en="Vulnerability Research on Open-Source Ground Station Systems via Satellite RF Signal Generation" data-ko="인공위성 RF 신호 생성을 통한 오픈소스 지상국 시스템 취약점 연구">"인공위성 RF 신호 생성을 통한 오픈소스 지상국 시스템 취약점 연구"</strong>
+        <strong data-en="Vulnerability Research on Open-Source Ground Station Systems via Satellite RF Signal Generation" data-ko="인공위성 RF 신호 생성을 통한 오픈소스 지상국 시스템 취약점 연구">인공위성 RF 신호 생성을 통한 오픈소스 지상국 시스템 취약점 연구</strong>
         <p><span data-en="CISC (KCI)" data-ko="정보보호학회 (KCI)">정보보호학회 (KCI)</span> <span class="cv-badge">Accepted</span> · <a href="{{ '/assets/cisc2026_ground_station.pdf' | prepend: site.baseurl }}" target="_blank">PDF</a></p>
         <p class="cv-timeline__sub">Gyeongje Oh, Daehee Jang</p>
       </div>

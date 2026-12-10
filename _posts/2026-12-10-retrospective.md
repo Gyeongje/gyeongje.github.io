@@ -3,6 +3,7 @@ layout: page
 title: "지금까지의 회고록"
 date: 2026-12-10 00:00:00 +0900
 categories: ["daily"]
+published: false
 ---
 
 안녕하세요 요즘 AI로 인해 예전의 3~5년이 지금의 1년처럼 느껴질 정도로 1년의 밀도가 압도적으로 높아진거같습니다. 
